@@ -118,3 +118,5 @@ ids of the road works already seen with a salted fingerprint of the zone, not it
   in Québec, nor during a snow storm (on that day every segment around Montréal was bare).
 - Road warnings (incidents, closures announced on Québec 511) are not part of these open datasets and are not read.
 - quebec511.info itself is not read (it refuses automated clients); only the open data service is.
+
+Québec 511 and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by the owner of Québec 511.

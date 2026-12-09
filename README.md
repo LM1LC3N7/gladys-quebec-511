@@ -38,3 +38,5 @@ are in `test/fixtures/`, and the real-clock tests serve them from a local HTTP s
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Québec 511 and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by the owner of Québec 511.

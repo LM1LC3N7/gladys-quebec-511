@@ -130,3 +130,5 @@ zone les identifiants des travaux déjà vus avec une empreinte salée de la zon
   ouvertes et ne sont pas lus.
 - Le site quebec511.info lui-même n'est pas lu (il refuse les clients automatisés) ; seul le service de données
   ouvertes l'est.
+
+Québec 511 et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec le titulaire de Québec 511 ni approuvée par lui.

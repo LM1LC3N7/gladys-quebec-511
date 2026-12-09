@@ -61,3 +61,4 @@
   process start.
 - **Checked live on 2026-11-15**: the module code against the real service from the VM (Montréal, Québec City,
   Laurentides), then installed in the sandbox Gladys.
+- No logo (2026-12-09): quebec511.info answers 403 to a plain request (page unreadable, anti-bot not bypassed), so no logo and no owner read (fallback 'their respective owner').

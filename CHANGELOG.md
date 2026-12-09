@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice: Québec 511 and its logo are trademarks of their respective owner
+
 ## [0.1.1] - 2026-11-19
 
 ### Added
