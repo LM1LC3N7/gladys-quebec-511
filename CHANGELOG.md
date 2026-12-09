@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-09
+
 ### Changed
 
 - Trademark notice: Québec 511 and its logo are trademarks of their respective owner
@@ -35,5 +37,6 @@ the notes of the version's GitHub Release.
 - One read of an unreadable `/data` at a time (a hanging read is never doubled); the status is up to date once
   `/data` reads again.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-quebec-511/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-quebec-511/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/LM1LC3N7/gladys-quebec-511/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-quebec-511/releases/tag/v0.1.1
